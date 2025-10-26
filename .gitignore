@@ -1,0 +1,19 @@
+# Logs
+*.log
+/bot_citas.log
+
+# Dependency files
+/uv.lock
+/pyproject.toml
+
+# Environment variables
+.env
+
+# Other files
+/PASOS_SIMPLES.txt
+/INSTRUCCIONES_RENDER.md
+/render.yaml
+/Dockerfile
+/generated-icon.png
+/bot-citas-github.tar.gz
+
